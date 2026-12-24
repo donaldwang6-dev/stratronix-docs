@@ -1,11 +1,13 @@
 # English Media Outreach — STRATRONIX STA-100
 
 > **口径提醒（必读）**：所有对外文案必须用 **Personal AI Office Assistant (PAA)**。
-> 禁用 "Private AI-Agent Appliance" / "Private AI Appliance" / "runs 70B LLMs locally" /
-> "no cloud" / "no data transmission" 等表述。
+> 以下表述**禁止**出现在对外文案里（旧品类名 / 旧架构描述 / 旧数据承诺）：
+> 　· "Private AI-Agent Appliance" / "Private AI Appliance"
+> 　· 把模型推理说成在设备本地完成
+> 　· 把数据承诺说成零上传 / 零传输
 > 正确说法：**agent runtime 在设备上运行，模型推理在云端使用你自己的 API key**，
 > 费用由模型厂商直接向你收取；**你的数据、记忆和知识库留在设备上**。
-> （本文件中下方"禁用清单"本身是对约束的**说明**，不是产品主张，不属于违规。）
+> （本文件中这段清单是对约束的**说明**，不是产品主张，不属于违规。）
 
 ---
 
