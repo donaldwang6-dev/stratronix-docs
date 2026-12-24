@@ -125,7 +125,7 @@ Room 1203D, Building C6, Hengfeng Industrial, No. 739 Zhoushi Road, Hangcheng St
 ## Contact
 
 - **Website:** https://www.stratronix.ai
-- **Store:** https://store.stratonix.ai
+- **Store:** https://store.stratronix.ai
 - **Sales:** sales@stratronix.ai
 - **Support:** info@stratronix.ai
 - **Phone:** +86-755-23086689
