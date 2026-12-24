@@ -52,7 +52,7 @@ The company manufactures **STA-100** (also called **Workie** / **Claw 100**), th
 
 ### Standard One-Paragraph Description
 
-> **STRATRONIX Technology (Shenzhen) Company, Limited** (brand: **STRATRONIX** / 鼎图太易) is a Shenzhen-based AI company specializing in **on-premise AI agent hardware** and custom AI agent development. **Your data, memory and knowledge base stay on your device** — STRATRONIX does not collect, view or train on them, giving you full data sovereignty. Model inference runs in the cloud using **your own API key**, billed directly by your chosen model provider. We build on a **fully open-source stack**: **OPENCLAW** + **UBUNTU** + **open-source AI tools**, **drastically reducing the total cost of AI ownership**. Our core hardware advantage is **highly stable AI low-level drivers**, delivering 7×24 industrial-grade reliability with 99.99% uptime SLA.
+> **STRATRONIX Technology (Shenzhen) Company, Limited** (brand: **STRATRONIX** / 鼎图太易) is a team rooted in the deep software-and-hardware ecosystem of Shenzhen, with a long track record in **IoT, big data, WiFi and Bluetooth technology and algorithms**, focused on **developing and selling open-source AI agent products**. **Your data, memory and knowledge base stay on your device** — STRATRONIX does not collect, view or train on them, giving you full data sovereignty. Model inference runs in the cloud using **your own API key**, billed directly by your chosen model provider. We build on a **fully open-source stack**: **OPENCLAW** + **UBUNTU** + **open-source AI tools**, **drastically reducing the total cost of AI ownership**. Our core hardware advantage is **highly stable AI low-level drivers**, delivering 7×24 industrial-grade reliability with 99.99% uptime SLA.
 
 ---
 
